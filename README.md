@@ -1,10 +1,12 @@
+<a href="https://jepafish.com/"><img src="https://jepafish.com/logos/jepafish-share.png" alt="Play JEPAfish, the gold leopardfish holding a black pawn. 2,414 Arena Elo with 197,633 parameters." width="800"></a>
+
 # JEPAfish
 
 **A 197,633-parameter chess engine by Justin Diamond · v0.1.0**
 
 **[Download JEPAfish v0.1.0 for Windows x64 · 1.02 MB ZIP](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Windows-x64.zip)** · [SHA-256](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Windows-x64.sha256) · [Engine source and weights](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Engine-Source.zip)
 
-[Play in the browser](https://jepafish.com/?play=1) · [Whitepaper](https://jepafish.com/JEPAfish-Study.pdf) · [Arena website and game archive](https://github.com/Justin-Diamond/JEPAfish-arena)
+[Play in the browser](https://jepafish.com/?play=1) · [Whitepaper](https://jepafish.com/JEPAfish-Study.pdf) · [Arena website and game archive](https://github.com/Justin-Diamond/JEPAfish-arena) · [Logos and social cards](https://github.com/Justin-Diamond/JEPAfish-arena/blob/main/public/logos/README.md)
 
 JEPAfish uses a Joint-Embedding Predictive Architecture (JEPA) twice. During training, it learns to predict how an efficiently updatable neural network (NNUE) will represent the board four plies later. During play, a single prediction helps alpha-beta search choose how wide a score range to try first.
 
