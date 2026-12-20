@@ -1,3 +1,4 @@
 * text=auto eol=lf
 *.nnue binary
 *.pred binary
+docs/JEPAfish.pdf binary export-ignore

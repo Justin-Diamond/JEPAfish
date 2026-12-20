@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite JEPAfish when using the engine in research."
+type: software
+title: "JEPAfish"
+authors:
+  - family-names: "Diamond"
+    given-names: "Justin"
+version: "0.1.0"
+date-released: "2026-12-20"
+repository-code: "https://github.com/Justin-Diamond/JEPAfish"
+url: "https://jepafish.com/"
+license-url: "https://github.com/Justin-Diamond/JEPAfish/blob/main/LICENSE"
+references:
+  - type: report
+    title: "JEPAfish — Predictive learning for chess evaluation and search"
+    authors:
+      - family-names: "Diamond"
+        given-names: "Justin"
+    year: 2026
+    url: "https://jepafish.com/JEPAfish-Study.pdf"

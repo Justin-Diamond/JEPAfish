@@ -6,7 +6,7 @@
 
 **[Download JEPAfish v0.1.0 for Windows x64 · 1.02 MB ZIP](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Windows-x64.zip)** · [SHA-256](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Windows-x64.sha256) · [Engine source and weights](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Engine-Source.zip)
 
-[Play in the browser](https://jepafish.com/?play=1) · [Whitepaper](https://jepafish.com/JEPAfish-Study.pdf) · [Arena website and game archive](https://github.com/Justin-Diamond/JEPAfish-arena) · [Logos and social cards](https://github.com/Justin-Diamond/JEPAfish-arena/blob/main/public/logos/README.md)
+[Play in the browser](https://jepafish.com/?play=1) · [Whitepaper (PDF)](https://github.com/Justin-Diamond/JEPAfish/blob/main/docs/JEPAfish.pdf) · [Training guide](training/README.md) · [Games and telemetry](#games-and-telemetry) · [Arena website](https://github.com/Justin-Diamond/JEPAfish-arena) · [Logos and social cards](https://github.com/Justin-Diamond/JEPAfish-arena/blob/main/public/logos/README.md)
 
 JEPAfish uses a Joint-Embedding Predictive Architecture (JEPA) twice. During training, it learns to predict how an efficiently updatable neural network (NNUE) will represent the board four plies later. During play, a single prediction helps alpha-beta search choose how wide a score range to try first.
 
@@ -65,7 +65,27 @@ JEPAfish finished **9th of 27 at 2,414 local Elo** in the [Arena](https://jepafi
 
 In a separate 500-game test against the same evaluator with a fixed window, live prediction reduced full-window retries by 19.4% and scored 50.5%. The test showed no clear gain in speed or playing strength.
 
-[Review the games](https://jepafish.com/?games=632) · [Explore the results](https://jepafish.com/?openbench=1) · [Visit JEPAfish](https://jepafish.com/)
+[Review the NNUE Benchmark match](https://jepafish.com/?games=632) · [Explore the OpenBench results](https://jepafish.com/?openbench=1)
+
+## Games and telemetry
+
+[Replay JEPAfish against Arasan 26.1](https://jepafish.com/?test=634&game=37&ply=28&feature=182) just before **15.Qg6!!**. Choose **PGN** for the moves or **Full JSON** for the game, recorded search reports and model readings reconstructed from the published weights. The [search analysis](https://jepafish.com/study-data/arasan-replay.json) includes separate reruns of moves 13 and 15.
+
+The Arena hosts these downloads separately from the engine.
+
+| Download | Contents |
+|---|---|
+| [Annotated games (31.86 MB ZIP)](https://jepafish.com/JEPAfish-OpenBench-PGN.zip) | All 35,100 games in PGN format, grouped by pairing, with scores, depth, timing and node counts where available. |
+| [JEPAfish vs. each opponent (CSV)](https://jepafish.com/study-data/opponents.csv) | Records and move statistics for JEPAfish and each of its 26 opponents. |
+| [Standings (CSV)](https://jepafish.com/study-data/field.csv) · [Match summaries (JSON)](https://jepafish.com/arena384/field.json) | Local ratings, search statistics and average centipawn loss for 27 engines across 351 pairings. |
+
+For new games, see [how to capture the engine’s search telemetry](engine/README.md#inspect-a-search).
+
+## Whitepaper
+
+Justin Diamond, *JEPAfish — Predictive learning for chess evaluation and search*, v0.1.0 (2026). [Read online](https://jepafish.com/JEPAfish-Study.html) · [Download PDF](https://jepafish.com/JEPAfish-Study.pdf) · [Cite the software](CITATION.cff)
+
+The repository includes the paper in `docs/JEPAfish.pdf`. The engine ZIP contains the program with both trained networks, instructions and licenses. The paper and game data are separate downloads.
 
 ## License and credits
 
