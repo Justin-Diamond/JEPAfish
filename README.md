@@ -1,4 +1,4 @@
-<a href="https://jepafish.com/"><img src="https://jepafish.com/logos/jepafish-share.png?v=4" alt="Play JEPAfish, the gold leopardfish holding a black pawn. 2,414 Arena Elo with 197,633 parameters." width="800"></a>
+<a href="https://jepafish.com/"><img src="https://jepafish.com/logos/jepafish-share.png?v=5" alt="Play JEPAfish, the gold leopardfish holding a black pawn. 2,414 Arena Elo with 197,633 parameters." width="800"></a>
 
 # JEPAfish
 
