@@ -1,0 +1,12 @@
+.build/
+.venv/
+__pycache__/
+*.py[cod]
+/engine/JEPAfish
+/engine/JEPAfish.exe
+/data/
+/dozen-labels-v1/
+/models/
+/runs/
+.zig-cache/
+zig-out/

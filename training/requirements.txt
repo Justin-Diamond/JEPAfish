@@ -1,0 +1,5 @@
+chess==2.0.0
+numpy==2.5.5
+requests==2.34.2
+torch==2.11.0
+zstandard==0.26.0
