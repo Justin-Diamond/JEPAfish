@@ -6,7 +6,9 @@
 
 **[Download JEPAfish v0.1.0 for Windows x64 · 1.02 MB ZIP](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Windows-x64.zip)** · [SHA-256](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Windows-x64.sha256) · [Engine source and weights](https://github.com/Justin-Diamond/JEPAfish/releases/download/v0.1.0/JEPAfish-Engine-Source.zip)
 
-[Play in the browser](https://jepafish.com/?play=1) · [Whitepaper (PDF)](https://github.com/Justin-Diamond/JEPAfish/blob/main/docs/JEPAfish.pdf) · [Training guide](training/README.md) · [Games and telemetry](#games-and-telemetry) · [Arena website](https://github.com/Justin-Diamond/JEPAfish-arena) · [Logos and social cards](https://github.com/Justin-Diamond/JEPAfish-arena/blob/main/public/logos/README.md)
+[Play in the browser](https://jepafish.com/?play=1) · [Challenge JEPAfish on Lichess](https://lichess.org/?user=JEPAfish&variant=standard&minutesPerSide=3&increment=2&gameMode=casual#friend) · [Whitepaper (PDF)](https://github.com/Justin-Diamond/JEPAfish/blob/main/docs/JEPAfish.pdf) · [Training guide](training/README.md) · [Games and telemetry](#games-and-telemetry) · [Arena website](https://github.com/Justin-Diamond/JEPAfish-arena) · [Logos and social cards](https://github.com/Justin-Diamond/JEPAfish-arena/blob/main/public/logos/README.md)
+
+The [Lichess bot](https://lichess.org/@/JEPAfish) accepts one game at a time when online. The link opens a casual 3+2 challenge. You can change the clock or choose rated play before sending it.
 
 JEPAfish uses a Joint-Embedding Predictive Architecture (JEPA) twice. During training, it learns to predict how an efficiently updatable neural network (NNUE) will represent the board four plies later. During play, a single prediction helps alpha-beta search choose how wide a score range to try first.
 
