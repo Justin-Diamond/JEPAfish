@@ -1,4 +1,4 @@
-<a href="https://jepafish.com/"><img src="https://jepafish.com/logos/jepafish-share.png?v=8" alt="Play JEPAfish, the gold leopardfish holding a black pawn. Estimated 2,664 Arena Elo with 197,633 parameters." width="800"></a>
+<a href="https://jepafish.com/"><img src="https://jepafish.com/logos/jepafish-share.png?v=9" alt="Play JEPAfish, the gold leopardfish holding a black pawn. Estimated 2,709 Arena Elo with 197,633 parameters." width="800"></a>
 
 # JEPAfish
 
@@ -63,11 +63,11 @@ The neural and classical scores contribute equally to the static evaluation. Fro
 
 ## Playing strength
 
-JEPAfish placed **8th of 13 at an estimated 2,664 Arena Elo** in the [Main Arena](https://jepafish.com/?leaderboard=1). Each side started with 60 seconds and earned 600 ms per move. All 7,800 games finished without a time forfeit under the 250 ms grace rule. JEPAfish won 29 games, drew 44 and lost 27 against NNUE Benchmark. The field rating gap was +6.2 Elo (95% interval −25.1 to +35.5), too close to establish a strength advantage.
+JEPAfish placed **11th of 19 at an estimated 2,709 Arena Elo** in the [Main Arena](https://jepafish.com/?leaderboard=1). Each side started with 60 seconds and earned 600 ms per move. The rated pool includes 17 external entries, JEPAfish and NNUE Benchmark. All 17,100 rated games finished without a time forfeit under the 250 ms grace rule. JEPAfish won 29 games, drew 44 and lost 27 against NNUE Benchmark. The field rating gap was +7.3 Elo (95% interval −21.5 to +35.2), too close to establish a strength advantage.
 
-The Arena aligns the average rating of five matching releases with the [Computer Chess Index](https://computer-chess-index.github.io/cci/CCIRatings2.html) at the same clock. The 95% interval for JEPAfish (2,590–2,742) covers opening variation only. CCI has not rated JEPAfish directly. The earlier [Speed Chess event](https://jepafish.com/?leaderboard=1&event=speed) retains all 35,100 games at a flexible 20 ms target per move. Its CCI short-clock reference (8 s + 80 ms) is an approximate proxy. The clocks and fields differ.
+The Arena aligns the average rating of five matching releases with the [Computer Chess Index](https://computer-chess-index.github.io/cci/CCIRatings2.html) at the same clock. The 95% interval for JEPAfish (2,636–2,779) covers opening variation only. CCI has not rated JEPAfish directly. The earlier [Speed Chess event](https://jepafish.com/?openbench=1&event=speed) retains all 35,100 games at a flexible 20 ms target per move. Its CCI short-clock reference (8 s + 80 ms) is an approximate proxy. The clocks and fields differ.
 
-In a separate 500-game test against the same evaluator with a fixed window, live prediction reduced full-window retries by 19.4% and scored 50.5%. The test showed no clear gain in speed or playing strength.
+In a separate 1,000-game test at 60 + 0.6 against the same evaluator with a fixed window, live prediction reduced full-window retries by 13.3% (95% interval 12.2–14.4%) and scored 48.85%. The test showed no clear gain in speed or playing strength.
 
 [Review the NNUE Benchmark match](https://jepafish.com/?games=877) · [Explore the OpenBench results](https://jepafish.com/?openbench=1)
 
@@ -79,10 +79,10 @@ The Arena hosts these downloads separately from the engine.
 
 | Download | Contents |
 |---|---|
-| [Main Arena games](https://jepafish.com/JEPAfish-60s-PGN.zip) | All 7,800 games in PGN format with clock and search information. |
+| [Main Arena games](https://jepafish.com/JEPAfish-60s-PGN.zip) | All 35,100 games in PGN format with clock and search information. |
 | [Speed Chess games](https://jepafish.com/JEPAfish-OpenBench-PGN.zip) | All 35,100 earlier games at the flexible 20 ms target. |
 | [JEPAfish vs. each opponent (CSV)](https://jepafish.com/study-data/long-opponents.csv) | Records and match links for all 12 Main Arena opponents. |
-| [Standings (CSV)](https://jepafish.com/study-data/long-field.csv) · [Match summaries (JSON)](https://jepafish.com/arena384/long-field.json) | Ratings, intervals and search statistics for 13 engines across 78 pairings. |
+| [Standings (CSV)](https://jepafish.com/study-data/rated-field.csv) · [Match summaries (JSON)](https://jepafish.com/arena384/rated-field.json) | Ratings, intervals and search statistics for 19 engines across 171 pairings. |
 
 For new games, see [how to capture the engine’s search telemetry](engine/README.md#inspect-a-search).
 
