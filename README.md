@@ -1,4 +1,4 @@
-<a href="https://jepafish.com/"><img src="https://jepafish.com/logos/jepafish-share.png?v=9" alt="Play JEPAfish, the gold leopardfish holding a black pawn. Estimated 2,709 Arena Elo with 197,633 parameters." width="800"></a>
+<a href="https://jepafish.com/"><img src="https://jepafish.com/logos/jepafish-share.png?v=10" alt="Play JEPAfish, the gold leopardfish holding a black pawn. Estimated 2,708 Arena Elo with 197,633 parameters." width="800"></a>
 
 # JEPAfish
 
@@ -63,13 +63,17 @@ The neural and classical scores contribute equally to the static evaluation. Fro
 
 ## Playing strength
 
-JEPAfish placed **11th of 19 at an estimated 2,709 Arena Elo** in the [Main Arena](https://jepafish.com/?leaderboard=1). Each side started with 60 seconds and earned 600 ms per move. The rated pool includes 17 external entries, JEPAfish and NNUE Benchmark. All 17,100 rated games finished without a time forfeit under the 250 ms grace rule. JEPAfish won 29 games, drew 44 and lost 27 against NNUE Benchmark. The field rating gap was +7.3 Elo (95% interval −21.5 to +35.2), too close to establish a strength advantage.
+JEPAfish placed **11th of 19 at an estimated 2,708 Arena Elo** in the [Main Arena](https://jepafish.com/?leaderboard=1). Each side started with 60 seconds and earned 600 ms per move. The rated pool includes 17 external entries, JEPAfish and NNUE Benchmark. All 17,100 rated games finished without a time forfeit under the 250 ms grace rule. JEPAfish won 28 games, drew 47 and lost 25 against the new NNUE Benchmark, which finished at 2,695 Elo. The field gap was +12.5 Elo (95% interval −20.5 to +43.2). The games do not establish a strength advantage.
 
-The Arena aligns the average rating of five matching releases with the [Computer Chess Index](https://computer-chess-index.github.io/cci/CCIRatings2.html) at the same clock. The 95% interval for JEPAfish (2,636–2,779) covers opening variation only. CCI has not rated JEPAfish directly. The earlier [Speed Chess event](https://jepafish.com/?openbench=1&event=speed) retains all 35,100 games at a flexible 20 ms target per move. The [Speed Chess leaderboard](https://jepafish.com/?leaderboard=1&event=speed) refits the same 19 entries. All Speed Chess ratings are provisional because 20 ms per move is not a standard CCI time control. Each speed pool assigns Stockfish 19 at its 2,400 setting a fixed 2,400 Elo. JEPAfish ranks ninth at 2,558 and NNUE Benchmark ranks 14th at 2,478.
+Both models learned from the same million games, with identical initial evaluator weights, score targets and 12 heuristic labels per side. Both use a 148,033-parameter evaluator. JEPAfish adds a 49,600-parameter predictor during training and uses it to choose a search window during play. The supervised benchmark uses a fixed ±40 cp window. Mean absolute error before search was 120.51 cp for JEPAfish and 120.23 cp for NNUE. The paired 95% interval for the difference spans zero (−0.36 to +0.91 cp).
+
+The new matches used Windows builds of both primary engines under Wine. Stockfish 19 ran on Linux. The speed fit reuses 1,700 verified fixed-window games and adds 100 against Stockfish 19 at its 2,400 setting. The previous [four-label match](https://jepafish.com/?games=877) remains in the archive.
+
+The Arena aligns the average rating of five matching releases with the [Computer Chess Index](https://computer-chess-index.github.io/cci/CCIRatings2.html) at the same clock. The 95% interval for JEPAfish (2,645–2,766) covers opening variation only. CCI has not rated JEPAfish directly. The earlier [Speed Chess event](https://jepafish.com/?openbench=1&event=speed) retains all 35,100 games at a flexible 20 ms target per move. The [Speed Chess leaderboard](https://jepafish.com/?leaderboard=1&event=speed) refits the same 19 entries. All Speed Chess ratings are provisional because 20 ms per move is not a standard CCI time control. Each speed pool assigns Stockfish 19 at its 2,400 setting a fixed 2,400 Elo. JEPAfish ranks ninth at 2,556 and NNUE Benchmark ranks 14th at 2,474.
 
 In a separate 1,000-game test at 60 + 0.6 against the same evaluator with a fixed window, live prediction reduced full-window retries by 13.3% (95% interval 12.2–14.4%) and scored 48.85%. The test showed no clear gain in speed or playing strength.
 
-[Review the NNUE Benchmark match](https://jepafish.com/?games=877) · [Explore the OpenBench results](https://jepafish.com/?openbench=1)
+[Review the NNUE Benchmark match](https://jepafish.com/?games=94000) · [Explore the OpenBench results](https://jepafish.com/?openbench=1)
 
 ## Games and telemetry
 
