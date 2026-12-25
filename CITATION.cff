@@ -12,7 +12,7 @@ url: "https://jepafish.com/"
 license-url: "https://github.com/Justin-Diamond/JEPAfish/blob/main/LICENSE"
 references:
   - type: report
-    title: "JEPAfish — Predictive learning for chess evaluation and search"
+    title: "JEPAfish — Predictive learning for chess evaluation at three scales"
     authors:
       - family-names: "Diamond"
         given-names: "Justin"

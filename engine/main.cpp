@@ -60,23 +60,20 @@ Limits limits(istringstream& in) {
     if(!l.ms&&time) l.ms=max(1,min(time/3,time/30+inc/2));
     return l;
 }
-extern "C" const unsigned char evalData[], predictionData[];
+extern "C" const unsigned char evalData[];
 asm(
 #ifdef _WIN32
     ".section .rdata,\"dr\"\n"
 #else
     ".section .rodata,\"a\",@progbits\n"
 #endif
-    ".balign 32\n.globl evalData\nevalData:\n.incbin \"live.nnue\"\n"
-    ".balign 32\n.globl predictionData\npredictionData:\n.incbin \"live.nnue.pred\"\n.text\n");
+    ".balign 32\n.globl evalData\nevalData:\n.incbin \"live.nnue\"\n.text\n");
 
 int main() {
-    static_assert(sizeof(Network)==604452 && sizeof(Predictor)==198400);
+    static_assert(sizeof(Network)==604452);
     net=make_unique<Network>();
-    pred=make_unique<Predictor[]>(1);
     std::memcpy(net.get(),evalData,sizeof(Network));
-    std::memcpy(pred.get(),predictionData,sizeof(Predictor));
-    engine.mode=SUPER;
+    engine.mode=TUNED;
     engine.resize(16);
 #ifdef _WIN32
     if (_isatty(_fileno(stdin))) {
