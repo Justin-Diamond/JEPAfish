@@ -4,7 +4,13 @@
 
 **A 148,033-parameter chess engine by Justin Diamond · v0.1.0**
 
-**[Download JEPAfish v0.1.0 for Windows x64 · 1.26 MB executable](https://jepafish.com/JEPAfish-Windows-x64.zip)** · [SHA-256](https://jepafish.com/JEPAfish-Windows-x64.sha256) · [Engine source and weights](https://jepafish.com/JEPAfish-Engine-Source.zip)
+| Download | Platform | Executable | Parameters | Training games |
+|---|---|---:|---:|---:|
+| [JEPAfish](https://jepafish.com/JEPAfish-Windows-x64.zip) | Windows x64 | 1.26 MB | 148,033 | 1,000,000 |
+| [JEPAminnow](https://jepafish.com/minnow/JEPAminnow-Linux.zip) | Linux x86-64 | 179 kB | 9,253 | 20,000 |
+| [JEPAguppy](https://jepafish.com/guppy/JEPAguppy-Linux.zip) | Linux x86-64 | 179 kB | 9,253 | 10,000 |
+
+[All three ZIPs on GitHub](downloads/) · [SHA-256 checksums](downloads/SHA256SUMS) · [JEPAfish source and weights](https://jepafish.com/JEPAfish-Engine-Source.zip) · [Minnow and Guppy source](https://github.com/Justin-Diamond/JEPAfish-arena/tree/main/engine/minnow)
 
 [Play in the browser](https://jepafish.com/?play=1) · [Challenge JEPAfish on Lichess](https://lichess.org/?user=JEPAfish&variant=standard&minutesPerSide=3&increment=2&gameMode=casual#friend) · [Whitepaper (PDF)](https://github.com/Justin-Diamond/JEPAfish/blob/main/docs/JEPAfish.pdf) · [Training guide](training/README.md) · [Games and telemetry](#games-and-telemetry) · [Arena website](https://github.com/Justin-Diamond/JEPAfish-arena) · [Logos and social cards](https://github.com/Justin-Diamond/JEPAfish-arena/blob/main/public/logos/README.md)
 
@@ -14,8 +20,8 @@ JEPAfish uses a Joint-Embedding Predictive Architecture (JEPA) to train an effic
 
 ## Play locally
 
-1. Download the [Windows x64 ZIP](https://jepafish.com/JEPAfish-Windows-x64.zip) and extract it.
-2. In a chess GUI that supports the Universal Chess Interface (UCI), add `JEPAfish.exe` as a new engine. The unsigned release requires an x86-64 CPU with AVX2, BMI2 and FMA.
+1. Download the ZIP for your engine and extract it. All three engines include their evaluator.
+2. In a chess GUI that supports the Universal Chess Interface (UCI), add `JEPAfish.exe` on Windows or `JEPAminnow` or `JEPAguppy` on Linux. All three require AVX2, BMI2 and FMA. The Windows build is unsigned. On Linux, install libstdc++ and ensure the engine has execute permission.
 3. Start a game or use the GUI’s analysis board. The default hash table is 16 MiB.
 
 For a quick terminal test, run `.\JEPAfish.exe` in PowerShell. Enter these commands one line at a time.
